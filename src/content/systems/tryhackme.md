@@ -1,23 +1,27 @@
 ---
-title: "TryHackMe & CTFs"
+title: "Labs & CTFs"
 designation: Security
-summary: CTFs, red-team labs, and a couple of challenges I wrote. Top 1% on TryHackMe.
-role: Practitioner & challenge author
-period: "Dec 2017 — present"
+summary: "Red team labs and CTFs, including a 17-host capstone and 1st place in the DEF CON 31 intro CTF course."
+role: Player
+period: "2021 — present"
 status: ongoing
-stack: [TryHackMe, HackTheBox, Volatility, CTF]
+stack: [TryHackMe, HackTheBox, Active Directory, BloodHound, Metasploit]
+live: https://tryhackme.com/p/lunapuv
 order: 28
-featured: true
+featured: false
 ---
 
-## What it is
+## What I've done
 
-I have been doing CTFs and lab work since 2017. The TryHackMe Red Teamer Capstone was a simulated 17-host corporate network: enumeration, footholds, and lateral movement. I am in the top 1% of TryHackMe users. The profile is at [tryhackme.com/p/lunapuv](https://tryhackme.com/p/lunapuv).
+I've been doing labs and CTFs on TryHackMe and HackTheBox for years, and I'm in the top 1% on TryHackMe. Here are some of them:
 
-I also write challenges. I wrote Cat Pictures 1 and 2 for TryHackMe. For McGill's CTF, I wrote a challenge that started with a Linux memory dump: use Volatility to find the binary, reverse it, and extract the flag. That CTF no longer exists, so the challenge is not linked.
+- **Red Teamer Capstone:** a simulated corporate network with 17 hosts. I used NTLM exploitation, Kerberos Golden Tickets and SSH pivoting to get through it.
+- **DEF CON 31 (2023):** my team of 5 came 1st out of 10 in the CTF introduction course. I was team leader.
+- **Holo:** I was an early tester for this TryHackMe network before it was public.
+- **Cyber Camp (2023):** I got the Enigma Award at the US Space and Rocket Center.
 
-## What's hard
+I also have TryHackMe's Jr Penetration Tester (2024) and Throwback (2021) certificates.
 
-The first shell is the easy part. The second host is where it gets interesting: pivoting, credential reuse, and knowing which service is the intended path versus a rabbit hole.
+## I make challenges too
 
-Writing a challenge is a different skill from solving one. You have to make the path discoverable, the difficulty honest, and the flag reachable without guessing.
+I made [Cat Pictures 1 & 2](/systems/cat-pictures/) on TryHackMe, and I write [forensics challenges](/systems/yunctf/) for McGill's YUNCTF.

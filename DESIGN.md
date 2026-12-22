@@ -42,7 +42,9 @@ portfolio that a recruiter can scan in thirty seconds without playing anything.
      things, each checkable with a line of dry narration and a link to its record: the pinwheel
      server and a floating T-piece (evil-tetris) on the shelf; a monitor showing Fedora and the red
      TMS570 board on the desk; two cat pictures (one cat, then two: the Cat Pictures
-     TryHackMe rooms); a Clocktower grimoire and a packed-up `k8s` box on the floor. The window
+     TryHackMe rooms); a low shelf under the window with a stick of RAM in an evidence
+     bag (the YUNCTF memory challenge), a stack of problem sets (ocw-mcp) and a compiler book (CobraC);
+     a handheld on the rug (hackwatch); a packed-up `k8s` box on the floor. The window
      shows Montréal's actual sky for the hour, and a tiny red tree on a far hill.
      Clicking walks the cat there (grid pathfinding around the furniture), then checks.
    - **The tree room** (`src/scripts/room.ts`), the secret. Never on a first visit. On later

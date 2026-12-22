@@ -1,38 +1,30 @@
 ---
 title: nix-lab
 designation: Homelab
-summary: One Proxmox host, twelve NixOS LXC containers, one flake.
+summary: "My homelab: one Proxmox server and twelve NixOS containers, all set up from one flake."
 role: Solo
 period: 2024 — present
 status: operational
 stack: [NixOS, Nix flakes, Proxmox, LXC]
 repo: https://github.com/lpuv/nix-lab
-order: 10
+order: 13
 featured: true
 ---
 
-## The problem
-
-My homelab worked, and nobody could rebuild it. Services were installed by hand, config drifted, and the only record of how anything worked was my memory and some half-written notes. Every rebuild was archaeology.
-
-I wanted each machine to be a file.
-
 ## What it is
 
-The homelab is one Proxmox host called `pinwheel`. It runs twelve NixOS LXC containers: `ipa`, `panel`, `dns`, `media`, `cfproxy`, `trilium`, `finance`, `twitch-miner`, `changes`, `timeline`, `home`, and `monitor`. They all live under `*.internal.craftcat.dev`.
+My homelab is one Proxmox server called `pinwheel`, running twelve NixOS containers: `ipa`, `panel`, `dns`, `media`, `cfproxy`, `trilium`, `finance`, `twitch-miner`, `changes`, `timeline`, `home`, and `monitor`. All of them are configured from one flake.
 
-Proxmox does the machine, the storage, and the snapshots. NixOS does the config inside each container. The flake is the source of truth for the containers; the host stays boring.
+The server is a SER8 with a Ryzen 7 8745HS, 27 GiB of RAM, and a 2.32 TiB ZFS pool.
 
-The host is a SER8: Ryzen 7 8745HS, 27 GiB of RAM, a 414 GiB ext4 root, and a 2.32 TiB ZFS pool. Enough to run everything without making the homelab a second job.
+## Why NixOS
 
-## What was hard
+I used to install everything by hand, and I had to rely on my memory and some half-written notes to know how it all worked. Now the setup for each container is written down in the repo, so I can rebuild any of them. (I also tried [Kubernetes](/systems/infra-k8s/) for a while.)
 
-**The boundary.** A container is not a VM, so the networking is different, the isolation is different, and a bad bind mount can make the host's problem the container's problem.
+## What's hard
 
-**Secrets.** Anything secret can't live in the flake, but anything outside the flake breaks the one-source-of-truth property. I still haven't found a version of that I love.
+- **Containers:** networking and isolation work differently than in a VM, and a bad bind mount can cause problems on the host too.
+- **Secrets:** they can't go in the flake, and I still haven't found a way of handling them that I love.
+- **Setting up from scratch:** the first install is the one step I still can't reproduce from the repo.
 
-**Bootstrapping.** Declarative config assumes a machine that can already evaluate it. Getting from bare metal to the first generation is the one step that isn't reproducible.
-
-## What I'd change
-
-I'd start with impermanence on day one. Retrofitting it is worse.
+If I started over, I would set up impermanence from the beginning, because adding it later is a pain.
