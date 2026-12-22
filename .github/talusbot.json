@@ -1,0 +1,4 @@
+{
+  "setup": "npm ci",
+  "tools": ["Bash(npm ci:*)", "Bash(npm run check:*)", "Bash(npm run build:*)"]
+}
