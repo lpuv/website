@@ -1,7 +1,7 @@
 ---
 title: ocw-mcp
 designation: Tooling
-summary: An MCP server that lets Claude find MIT OpenCourseWare problem sets, exams, and their solutions by topic.
+summary: "An MCP server that finds MIT OpenCourseWare problem sets and exams by topic."
 role: Solo
 period: "2026 — present"
 status: in service
@@ -13,16 +13,15 @@ featured: true
 
 ## What it is
 
-MIT OpenCourseWare has years of problem sets and exams, filed by course. When I'm studying, I want them by topic. ocw-mcp is a small server that gives Claude four tools: search for problems, get one, get its solution, and list everything in a course.
+MIT OpenCourseWare has lots of problem sets and exams, and I wanted an easy way to find extra practice for whatever my classes are covering. ocw-mcp lets Claude search them by topic, open them, and find the matching solutions.
 
-It runs remotely over Streamable HTTP, so it works as a custom connector in claude.ai and the mobile apps.
+It's a remote MCP server, so it works as a custom connector in claude.ai and in the mobile apps.
 
-## The details that matter
+## Some details
 
-**Equations.** Extracting text from a PDF mangles math. The server can return page images instead, and does so by itself for scanned files.
+- Equations get mangled when you extract text from a PDF, so it can send images of the pages.
+- Search leaves out the solution files, so you don't get spoiled.
+- Some problem sets are split into several files. It tries to match each one to its solutions, and tells you if some are missing.
+- Files are cached on disk.
 
-**Solutions.** Matching a problem set to its solutions is less obvious than it sounds, because some sets are split across several files. When the solutions only cover part of a set, it says so. When it can't tell which file is right, it returns the candidates instead of guessing.
-
-**Spoilers.** Search leaves solution files out of the results.
-
-Files are cached on disk, and it's packaged as a Nix flake, so `nix run github:lpuv/opencourseware` starts it. The code is MIT licensed. The course material is MIT's, under CC BY-NC-SA, and every result carries the link and the license.
+It's packaged with Nix, so you can try it with `nix run github:lpuv/opencourseware`. My code is under the MIT license, and the course material is MIT's, under CC BY-NC-SA.

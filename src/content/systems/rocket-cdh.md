@@ -1,7 +1,7 @@
 ---
 title: "Orbital CubeSat C&DH"
 designation: Embedded
-summary: Firmware for the command and data handling system on McGill's Orbital CubeSat. FreeRTOS on a TMS570.
+summary: "Flight software for the command and data handling system on McGill's Orbital CubeSat, in C and FreeRTOS."
 role: C&DH member
 period: "Sep 2025 — present"
 status: ongoing
@@ -12,24 +12,18 @@ featured: true
 
 ## What it is
 
-The C&DH division builds the command and data handling system for McGill's Orbital CubeSat (OCS). The flight MCU is a TMS570LS0714PZQ. We develop on a TMS570LS1224 dev board, which is close enough to bring up drivers and far enough that the board config has to be swappable.
+I'm in the Command & Data Handling (C&DH) division of McGill Rocket Team's Orbital CubeSat, with 4 other people. We build the computer that takes in data from the rest of the satellite.
 
-I'm one of five people in the division. I write flight software and drivers in C, work on how data gets in from the other subsystems, and look after our DevOps workflows.
+The flight computer is a TMS570LS0714PZQ running FreeRTOS. We develop on a TMS570LS1224 board, which is very similar.
 
-## What's in the repo
+## What I do
 
-FreeRTOS runs the scheduler. The repo has the HAL and board configs, a NOR flash driver, a diagnostic service, and tests that run on the board. The `dev` branch carries the TMS570LS1224 configs; the flight MCU config is meant to be a swap, not a rewrite.
+I write flight software and drivers in C. That includes drivers to read and write SPI memory, and setting up the Reliance Edge file system. I also help with our DevOps workflows.
 
-My part includes drivers that sit on top of the manufacturer's and read and write SPI memory, and setting up Reliance Edge, the file system that goes on it.
-
-The flight repository is private (McGill Rocket Team). The [FreeRTOS and CMake base project](https://github.com/lpuv/TMS570LS0714-freertos-cmake) I made for the chip is public.
+The flight code is private, but my [base project for FreeRTOS on the TMS570LS0714](https://github.com/lpuv/TMS570LS0714-freertos-cmake) is public, if you would like to use CMake with it.
 
 ## What's hard
 
-The spacecraft is not a server. The memory budget is fixed, the watchdog will reset you, and you can't debug it after launch. The test campaign has to prove the behavior before the hardware is gone.
+You can't plug in a debugger once it's in space, so everything has to be tested before then. There's also a fixed amount of memory to work with.
 
-The dev board is not the flight MCU. The pin muxing and peripheral set are different, so a driver that works on the desk can still be wrong on the flight target. We hit that with MIBSPI muxing.
-
-## What I'd change
-
-I'd bring the flight MCU config into CI earlier, so the dev-board assumptions fail on a desk instead of in integration.
+The two chips also have different pins and peripherals, so a driver that works on the development board can still be wrong on the real one. We ran into this with the MIBSPI pins.

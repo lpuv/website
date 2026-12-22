@@ -1,7 +1,7 @@
 ---
 title: hackwatch
 designation: Tooling
-summary: Watches for new ROM hack releases, patches them ahead of time, and installs them only when I say so.
+summary: "A self-hosted service that watches for new ROM hack releases, patches them, and installs them once I approve."
 role: Solo
 period: "2026 — present"
 status: in service
@@ -11,28 +11,24 @@ order: 14
 featured: true
 ---
 
-## The problem
+## Why I made it
 
-ROM hacks get updates, but nothing tells you. You find the new version, patch a clean copy of the game, move it to the handheld, and rename the save so it still loads. Get one step wrong and you lose the save.
+I play ROM hacks on a handheld, and keeping them up to date by hand is annoying. You have to check for a new version, patch a clean copy of the game, copy it over, and rename your save so it still loads.
 
 ## What it does
 
-hackwatch follows GitHub releases and ordinary web pages. When a new version shows up, it checks the download, builds the patched file ahead of time, and sends me a notification with a link to a small approval page. Nothing is installed until I tap Update.
+hackwatch checks GitHub releases and web pages for new versions. When it finds one, it patches the game ahead of time and sends me a notification with a link. If I tap Update, it:
 
-Then it:
-
-1. refuses if that game's save changed in the last 15 minutes, because I'm probably playing it
-2. backs up the saves
+1. checks that the save hasn't changed in the last 15 minutes (I might be playing!)
+2. backs up my saves
 3. archives the old version and installs the new one
 4. renames the saves to match
-5. tells me when Syncthing has the file on the handheld
+5. tells me when Syncthing has sent the new file to my handheld
 
-If any step fails, it rolls back.
+If something fails, it puts everything back how it was.
 
-## What's in it
+## How it works
 
-The BPS, UPS and IPS patchers are pure Python and check their CRCs. xdelta patches go through `xdelta3`.
+It's written in Python with FastAPI and runs in Docker. I wrote the BPS, UPS and IPS patching in pure Python, and xdelta patches use `xdelta3`. It can also handle hacks that are built on top of other hacks.
 
-Some hacks are built on top of other hacks. If a new base comes out and the next patch doesn't support it yet, hackwatch waits instead of building something broken.
-
-It ships as a Docker image, with more than 150 tests. A tool that touches save files needs them.
+There are 150+ tests, because I would really like to not lose my saves.

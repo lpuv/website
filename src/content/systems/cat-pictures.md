@@ -1,7 +1,7 @@
 ---
 title: Cat Pictures 1 & 2
 designation: Security
-summary: Two free TryHackMe rooms I wrote. Each one has been joined by nearly 14,000 people.
+summary: "Two free TryHackMe rooms I made, each joined by nearly 14,000 people."
 role: Author
 period: "2021 — 2022"
 status: in service
@@ -13,20 +13,16 @@ featured: true
 
 ## What they are
 
-Two Easy-rated boot-to-root machines on TryHackMe. You get an IP address, and you work your way to a user flag and then root.
+Two free, Easy-rated TryHackMe rooms I made. You start with an IP address, find the user flag, and then get root. There are cats.
 
-[Cat Pictures](https://tryhackme.com/room/catpictures) came out in 2021. Its whole description is "I made a forum where you can post cute cat pictures!" [Cat Pictures 2](https://tryhackme.com/room/catpictures2) followed in 2022, now with more cat pictures.
+[Cat Pictures](https://tryhackme.com/room/catpictures) came out in 2021, and [Cat Pictures 2](https://tryhackme.com/room/catpictures2) followed in 2022. As of December 2026, about 13,900 people have joined each one!
 
-As of December 2026, about 13,900 people have joined each one.
+## How the second one works
 
-## What the second one is about
+*(Spoilers from here on!)*
 
-*(Spoilers from here on.)*
+You start with a photo gallery (it runs Lychee). The metadata of one of the photos leads you to a self-hosted Gitea, which has the Ansible repository that sets up the machine. If you commit a reverse shell to that repository and run the playbook from the OliveTin page, you get a shell.
 
-It starts as a photo gallery. One of the photos has more in its metadata than it should, and that leads to a self-hosted Gitea with an infrastructure repository in it. Ansible uses that repository to configure the host.
+I wanted to show that anyone who can commit to your infrastructure repo can control your server.
 
-So you don't have to break into the host. You commit to the repository, trigger the Ansible run, and the automation runs your code for you.
-
-That's the idea I wanted people to leave with: whoever can commit to the infrastructure repo controls the machine. The repo deserves the same protection as root.
-
-The [official write-up](https://accidental-gravity-57e.notion.site/Cat-Pictures-II-Official-Write-up-7f2958ae464949018966a5f3f0321923) has the full path.
+If you get stuck, here is the [official write-up](https://accidental-gravity-57e.notion.site/Cat-Pictures-II-Official-Write-up-7f2958ae464949018966a5f3f0321923).

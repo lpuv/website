@@ -1,7 +1,7 @@
 ---
 title: McGillEnhanced
 designation: Open source
-summary: A browser extension for McGill course registration. I'm a contributor.
+summary: "A browser extension for McGill course registration that I contribute to."
 role: Contributor
 period: "2025"
 status: in service
@@ -13,14 +13,12 @@ featured: false
 
 ## What it is
 
-McGillEnhanced is a community extension that fixes the parts of McGill's course registration and timetable that students have to fight every semester. I contribute to it. I didn't start it.
+McGillEnhanced is a community browser extension that makes McGill's course registration and course catalogue nicer to use. I didn't start it, but I contribute to it.
 
 ## What I fixed
 
-The extension had gone a while without an update, and by the time I got to it the site had moved underneath it: links and buttons that used to work were dead. I updated the code that hooked into the page so the existing features worked again.
+The extension hadn't been updated in a while and McGill's site had changed, so some of the links and buttons didn't work anymore. I updated them for the new pages.
 
-The bigger one was the course catalogue. The extension injects extra course information into the catalogue pages, and that had stopped working on the newer versions of the site. I ported the injection to the current pages so the extra info shows up again.
+I also fixed the course catalogue, where the extension adds extra information about each course. That had stopped working on the newer version of the site, and now it shows up again.
 
-## Why it's different from a side project
-
-The codebase has real users. A bug in a side project is a bug. A bug here breaks someone's registration at 8am on the day it opens. That changes the job: you read the surrounding code, you match conventions you didn't choose, and you take the boring fix if it's reviewable. It also means the site can change without warning, and you find out because someone's button stopped working.
+Other students use this to register for their classes, so I try to be careful with my changes!

@@ -1,7 +1,7 @@
 ---
 title: "Labs & CTFs"
 designation: Security
-summary: Red-team labs and CTFs. A 17-host capstone, and first place in the DEF CON 31 intro CTF course.
+summary: "Red team labs and CTFs, including a 17-host capstone and 1st place in the DEF CON 31 intro CTF course."
 role: Player
 period: "2021 — present"
 status: ongoing
@@ -11,20 +11,17 @@ order: 28
 featured: false
 ---
 
-## What it is
+## What I've done
 
-The biggest one is the TryHackMe Red Teamer Capstone, a simulated 17-host corporate network. I worked through it with NTLM exploitation, Kerberos Golden Tickets, and a lot of SSH pivoting.
+I've been doing labs and CTFs on TryHackMe and HackTheBox for years, and I'm in the top 1% on TryHackMe. Here are some of them:
 
-I'm in the top 1% of TryHackMe users, and I was an early tester for Holo, their corporate network lab, before it was public.
+- **Red Teamer Capstone:** a simulated corporate network with 17 hosts. I used NTLM exploitation, Kerberos Golden Tickets and SSH pivoting to get through it.
+- **DEF CON 31 (2023):** my team of 5 came 1st out of 10 in the CTF introduction course. I was team leader.
+- **Holo:** I was an early tester for this TryHackMe network before it was public.
+- **Cyber Camp (2023):** I got the Enigma Award at the US Space and Rocket Center.
 
-- **DEF CON 31 (2023):** first of 10 teams in the CTF introduction course, leading a team of five
-- **Space Camp (2023):** Enigma Award at the US Space and Rocket Center Cyber Camp
-- **Certificates:** TryHackMe Jr Penetration Tester (2024) and Throwback, an Active Directory lab (2021)
+I also have TryHackMe's Jr Penetration Tester (2024) and Throwback (2021) certificates.
 
-## What's hard
+## I make challenges too
 
-The first shell is the easy part. The second host is where it gets interesting: pivoting, credential reuse, and knowing which service is the intended path versus a rabbit hole.
-
-## The other side
-
-I write challenges too: [Cat Pictures 1 & 2](/systems/cat-pictures/) on TryHackMe, and [forensics challenges](/systems/yunctf/) for McGill's YUNCTF.
+I made [Cat Pictures 1 & 2](/systems/cat-pictures/) on TryHackMe, and I write [forensics challenges](/systems/yunctf/) for McGill's YUNCTF.

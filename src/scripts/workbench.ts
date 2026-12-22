@@ -107,7 +107,7 @@ export function initWorkbench() {
       id: 'window',
       glint: [72, 14],
       hit: [14, 8, 68, 58],
-      spot: [48, 112],
+      spot: [80, 114],
       lines: () => [
         `* (Montréal, ${time.label}. ${sky.label})`,
         '* (Very far away, there is a red tree.)',
@@ -128,9 +128,9 @@ export function initWorkbench() {
       hit: [114, 18, 46, 28],
       spot: [136, 112],
       lines: () => [
-        '* (Two cat pictures. One cat in the first. Two in the second.)',
-        '* (They are also TryHackMe rooms. Luna wrote both.)',
-        '* (Each one hides a flag.)',
+        "* (Two cat pictures.)",
+        "* (They are also TryHackMe rooms! Luna made both of them.)",
+        "* (Nearly 14,000 people have joined each one.)",
       ],
       href: '/systems/cat-pictures/',
     },
@@ -140,10 +140,8 @@ export function initWorkbench() {
       hit: [162, 20, 24, 16],
       spot: [172, 114],
       lines: () => [
-        '* (A small black box called pinwheel.)',
-        '* (Ryzen 7. 27 GiB of RAM. A 2.32 TiB ZFS pool.)',
-        '* (Twelve containers live inside: dns, media, trilium, monitor, and eight more.)',
-        '* (Every one of them is a file. Any of them could be rebuilt from nothing.)',
+        "* (A small black server called pinwheel.)",
+        "* (It runs Luna's homelab: twelve NixOS containers, all set up from one repo.)",
       ],
       href: '/systems/nix-lab/',
     },
@@ -152,7 +150,10 @@ export function initWorkbench() {
       glint: [207, 13],
       hit: [190, 12, 18, 22],
       spot: [190, 114],
-      lines: () => ['* (A T-piece from evil-tetris.)', '* (It was supposed to fall. It went up instead.)'],
+      lines: () => [
+        "* (A T-piece from Evil Tetris.)",
+        "* (It was supposed to fall. It went up instead.)",
+      ],
       href: '/systems/evil-tetris/',
     },
     {
@@ -169,8 +170,7 @@ export function initWorkbench() {
       spot: [196, 122],
       lines: () => [
         "* (A monitor. Fedora's on it.)",
-        '* (Luna packages software for Fedora: 86box, some Rust crates, makedeb.)',
-        "* (A package isn't done when it builds. It's done when someone else can rebuild it.)",
+        "* (Luna has been a Fedora packager and infrastructure volunteer since 2021.)",
       ],
       href: '/systems/fedora/',
     },
@@ -180,10 +180,8 @@ export function initWorkbench() {
       hit: [185, 45, 12, 13],
       spot: [184, 116],
       lines: () => [
-        '* (A sticky note on the wall. It says CVE-2012-2982.)',
-        "* (A Webmin bug from 2012. People assume it's dead. It isn't.)",
-        '* (Luna rebuilt the vulnerable server and wrote her own exploit, instead of using a public one.)',
-        '* (The fix was boring: patch it, and stop running it as root.)',
+        "* (A sticky note. It says CVE-2012-2982.)",
+        "* (It's an old Webmin bug. Luna wrote an exploit for it.)",
       ],
       href: '/systems/cve-2012-2982/',
     },
@@ -193,23 +191,11 @@ export function initWorkbench() {
       hit: [238, 64, 22, 12],
       spot: [246, 116],
       lines: () => [
-        '* (A red TMS570 board, plugged into the monitor.)',
-        "* (It's nearly the same chip as the CubeSat's flight computer.)",
-        '* (Nearly. A driver can work here and still be wrong in orbit.)',
+        "* (A red TMS570 board, plugged into the monitor.)",
+        "* (It's almost the same chip as the one on McGill's CubeSat.)",
+        "* (Luna writes flight software for it, in C.)",
       ],
       href: '/systems/rocket-cdh/',
-    },
-    {
-      id: 'grimoire',
-      glint: [123, 141],
-      hit: [98, 136, 28, 16],
-      spot: [112, 158],
-      lines: () => [
-        '* (A Blood on the Clocktower grimoire.)',
-        "* (The Storyteller keeps every player's secret in one of these.)",
-        '* (Luna wrote a Discord bot that keeps the digital one. It is also called grimoire.)',
-      ],
-      href: '/systems/grimoire/',
     },
     {
       id: 'box',
@@ -217,11 +203,57 @@ export function initWorkbench() {
       hit: [12, 146, 34, 26],
       spot: [56, 162],
       lines: () => [
-        '* (A cardboard box labelled k8s.)',
-        '* (It ran fine. It was just more cluster than one machine needed.)',
-        '* (It has been packed up.)',
+        "* (A cardboard box labelled k8s.)",
+        "* (The homelab used to run on Kubernetes. It was a lot of work for one machine.)",
       ],
       href: '/systems/infra-k8s/',
+    },
+    {
+      id: 'ram',
+      glint: [31, 73],
+      hit: [14, 71, 20, 16],
+      spot: [24, 116],
+      lines: () => [
+        "* (A stick of RAM in an evidence bag. The label says VOLATILE.)",
+        "* (It's a memory forensics challenge Luna made for the McGill Cybersecurity Club's CTF.)",
+        "* (Something is hiding in there.)",
+      ],
+      href: '/systems/yunctf/',
+    },
+    {
+      id: 'psets',
+      glint: [50, 77],
+      hit: [36, 75, 17, 12],
+      spot: [43, 116],
+      lines: () => [
+        "* (A stack of problem sets from MIT OpenCourseWare.)",
+        "* (Luna made an MCP server so Claude can find them by topic.)",
+      ],
+      href: '/systems/ocw-mcp/',
+    },
+    {
+      id: 'compiler',
+      glint: [66, 71],
+      hit: [55, 69, 14, 18],
+      spot: [62, 116],
+      lines: () => [
+        "* (A book: Writing a C Compiler.)",
+        "* (Luna is making one in Python. It is called CobraC.)",
+        "* (So far it can return 42.)",
+      ],
+      href: '/systems/cobrac/',
+    },
+    {
+      id: 'handheld',
+      glint: [251, 147],
+      hit: [231, 145, 22, 13],
+      spot: [242, 166],
+      lines: () => [
+        "* (A handheld. The game is still running.)",
+        "* (Luna made hackwatch to keep its ROM hacks up to date.)",
+        "* (It always asks before it installs anything.)",
+      ],
+      href: '/systems/hackwatch/',
     },
   ];
 
@@ -230,8 +262,9 @@ export function initWorkbench() {
     [174, 100, 100, 10], // desk
     [204, 104, 24, 14], // chair
     [278, 100, 16, 10], // lamp
-    [100, 140, 24, 10], // grimoire
     [14, 150, 30, 20], // box
+    [12, 100, 60, 10], // low shelf
+    [233, 148, 18, 8], // handheld
   ];
   const walkable = (x: number, y: number) =>
     x >= 6 && x <= RW - 6 && y >= 108 && (y <= 196 || (x > 127 && x < 173)) &&
@@ -756,6 +789,67 @@ export function initWorkbench() {
     R(269, 80, 3, 30, '#c9c4d0');
   }
 
+  /** Low white shelf under the window: evidence bag, problem sets, compiler book. */
+  function drawLowShelf() {
+    R(14, 90, 56, 19, '#122c33'); // the dark inside
+    R(12, 86, 60, 3, C.white);
+    R(12, 89, 60, 1, C.whiteLo);
+    R(12, 90, 2, 20, '#c9c4d0');
+    R(70, 90, 2, 20, '#c9c4d0');
+    R(14, 107, 56, 2, C.whiteLo);
+    // Textbooks on the bottom.
+    const spines: [number, number, string][] = [
+      [4, 14, '#6a3a4a'], [3, 12, '#8e8478'], [5, 15, '#2f5a6a'], [3, 13, '#a3825a'], [4, 11, '#4a4a6a'],
+    ];
+    let sx = 17;
+    for (const [w, h, c] of spines) {
+      R(sx, 107 - h, w, h, c);
+      R(sx, 109 - h, w, 1, 'rgba(255,255,255,0.25)');
+      sx += w;
+    }
+    // Evidence bag: clear plastic, a red seal, a stick of RAM.
+    R(15, 72, 18, 14, '#7f9aa3');
+    R(16, 75, 16, 10, '#5d7a84');
+    R(15, 72, 18, 2, '#d8263f');
+    R(17, 77, 14, 5, '#2f8a4a');
+    for (const x of [18, 22, 26]) R(x, 78, 3, 2, '#15151b');
+    R(17, 82, 14, 1, '#e0b84a');
+    R(23, 82, 1, 1, '#5d7a84');
+    R(16, 75, 1, 6, '#b4c8ce');
+    // Problem sets: a stack that has not been squared up.
+    for (let i = 0; i < 4; i++) {
+      R(37 + (i % 2), 84 - i * 2, 14, 2, i % 2 ? '#e6e2ea' : C.paper);
+      R(37 + (i % 2), 85 - i * 2, 14, 1, '#a59eb4');
+    }
+    R(37, 77, 14, 1, '#f4f1f8');
+    R(39, 77, 6, 1, '#a31f34');
+    // The compiler book, standing up, with a bookmark near the front.
+    R(56, 70, 12, 16, '#1f5a4a');
+    R(56, 70, 2, 16, '#153f34');
+    R(67, 71, 1, 14, '#e6e0d0');
+    R(60, 73, 5, 1, '#f2dc6a');
+    R(60, 75, 4, 1, '#f2dc6a');
+    // A letter C.
+    R(60, 78, 4, 1, '#e6e2ea');
+    R(60, 79, 1, 3, '#e6e2ea');
+    R(60, 82, 4, 1, '#e6e2ea');
+    R(58, 68, 1, 3, '#d8263f');
+  }
+
+  function drawHandheld(t: number) {
+    R(233, 147, 18, 9, '#5b4b8a');
+    R(233, 147, 18, 1, '#7a68ae');
+    R(233, 155, 18, 1, '#3d3162');
+    R(237, 149, 10, 5, '#1a2a1e');
+    R(238, 153, 8, 1, '#4f9a52');
+    // A very small game: something hops.
+    const hop = reduce ? 0 : Math.floor(t / 400) % 2;
+    R(241, 151 - hop, 2, 2, '#ffd800');
+    R(234, 151, 2, 1, C.ink);
+    R(248, 150, 1, 1, '#d8263f');
+    R(249, 152, 1, 1, '#f2dc6a');
+  }
+
   /** Tall paper floor lamp on wooden legs, lit. */
   function drawLamp(t: number) {
     const flick = reduce ? 0 : Math.sin(t * 0.003) * 0.02;
@@ -779,15 +873,6 @@ export function initWorkbench() {
     R(216, 106, 2, 8, '#d6d2de');
     R(206, 114, 22, 1, '#d6d2de');
     for (const x of [206, 216, 227]) R(x, 115, 1, 2, '#8e8a98');
-  }
-
-  function drawGrimoire() {
-    R(100, 140, 24, 10, '#4a1220');
-    R(100, 140, 24, 2, '#6a1c2c');
-    R(123, 140, 1, 10, '#2e0b14');
-    R(109, 143, 5, 5, '#c9a24a');
-    R(110, 144, 3, 3, '#4a1220');
-    R(111, 144, 1, 2, '#c9a24a');
   }
 
   function drawBox() {
@@ -872,12 +957,13 @@ export function initWorkbench() {
     drawLights(t);
     drawShelf(t);
     drawDesk();
+    drawLowShelf();
     drawLamp(t);
     // Floor objects and the cat, back to front.
     const floorThings: [number, () => void][] = [
       [117, drawChair],
-      [150, drawGrimoire],
       [170, drawBox],
+      [156, () => drawHandheld(t)],
       [P.y, drawPlayer],
     ];
     floorThings.sort((a, b) => a[0] - b[0]).forEach(([, f]) => f());
