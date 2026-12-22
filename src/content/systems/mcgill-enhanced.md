@@ -8,7 +8,7 @@ status: in service
 stack: [JavaScript, WebExtensions]
 repo: https://github.com/lpuv/McGillEnhanced
 order: 30
-featured: true
+featured: false
 ---
 
 ## What it is

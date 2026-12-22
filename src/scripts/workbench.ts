@@ -132,7 +132,7 @@ export function initWorkbench() {
         '* (They are also TryHackMe rooms. Luna wrote both.)',
         '* (Each one hides a flag.)',
       ],
-      href: '/systems/tryhackme/',
+      href: '/systems/cat-pictures/',
     },
     {
       id: 'pinwheel',

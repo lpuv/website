@@ -4,7 +4,7 @@ import Base from '../layouts/Base.astro';
 
 <Base
   title="Resume — Luna Puvilland"
-  description="Luna Puvilland — computer engineering undergrad at McGill. C&DH lead for the Orbital CubeSat, infrastructure and security."
+  description="Luna Puvilland — computer engineering undergrad at McGill. CubeSat flight software, infrastructure and security."
 >
   <div class="wrap area no-print">
     <p class="area__kicker">The formal record</p>
@@ -37,10 +37,11 @@ import Base from '../layouts/Base.astro';
       <div class="doc-block">
         <h2>Summary</h2>
         <p>
-          Computer engineering student at McGill, C&amp;DH lead for the Orbital CubeSat, and
-          infrastructure volunteer at Fedora. I build systems that stay up, and I take old
-          software apart to see how it breaks. Security work is the other half, mostly CTFs and
-          red-team labs.
+          Computer engineering student at McGill, writing flight software for the Orbital
+          CubeSat, and infrastructure volunteer at Fedora. I build systems that stay up, and I take
+          software apart to see how it breaks. Security work is the other half: red-team labs, CTFs,
+          and the challenges I write for them. Bilingual in English and French. Looking for a
+          Summer 2027 internship.
         </p>
       </div>
 
@@ -70,18 +71,18 @@ import Base from '../layouts/Base.astro';
 
         <div class="entry">
           <div class="entry__line">
-            <h3>Command and Data Handling Lead — McGill Rocket Team: CubeSat Division</h3>
+            <h3>Command and Data Handling Member — McGill Rocket Team: CubeSat Division</h3>
             <span class="entry__meta">Sep 2025 — present</span>
           </div>
           <span class="entry__org">McGill University</span>
           <ul>
-            <li>Lead the C&amp;DH division for McGill's Orbital CubeSat.</li>
-            <li>Own the firmware and software stack on the TMS570LS0714PZQ core MCU.</li>
+            <li>Member of the 5-person C&amp;DH division for McGill's Orbital CubeSat.</li>
+            <li>Develop FreeRTOS flight software for the TMS570LS0714PZQ core MCU: task scheduling, telemetry, and fault tolerance.</li>
             <li>
               Direct data intake from auxiliary systems and manage the division's DevOps
               workflows.
             </li>
-            <li>Program a barebones operating system for the onboard TI microcontroller.</li>
+            <li>Write SPI memory drivers and set up the Reliance Edge embedded file system.</li>
           </ul>
         </div>
 
@@ -111,9 +112,9 @@ import Base from '../layouts/Base.astro';
           </div>
           <span class="entry__org">Open source</span>
           <ul>
-            <li>Package software tools and submit them to official Fedora repositories.</li>
-            <li>Resolve tickets and manage project resources in the Ansible-based infrastructure.</li>
-            <li>Deploy applications to project servers using Kubernetes and OpenShift.</li>
+            <li>Packaged 4+ software tools for the official Fedora repositories.</li>
+            <li>Resolved 10+ tickets and manage project resources in the Ansible-based infrastructure.</li>
+            <li>Deployed 2 applications to project servers using Kubernetes and OpenShift.</li>
           </ul>
         </div>
 
@@ -124,7 +125,7 @@ import Base from '../layouts/Base.astro';
           </div>
           <span class="entry__org">Los Angeles, CA</span>
           <ul>
-            <li>Built an asset management website for the IT office's Chromebook checkout process.</li>
+            <li>Built an asset management website for Chromebook checkout at a school of 2,000+ students.</li>
             <li>Implemented student ID scanning and automated SMS reminders for overdue assets.</li>
           </ul>
         </div>
@@ -132,12 +133,19 @@ import Base from '../layouts/Base.astro';
         <div class="entry">
           <div class="entry__line">
             <h3>Penetration Testing &amp; Systems Admin — TryHackMe / HackTheBox</h3>
-            <span class="entry__meta">Dec 2017 — present</span>
+            <span class="entry__meta">2021 — present</span>
           </div>
           <span class="entry__org">Self-directed</span>
           <ul>
             <li>Completed the Red Teamer Capstone against a simulated 17-host corporate network.</li>
-            <li>Top 1% of TryHackMe users; authored challenges for TryHackMe and McGill's CTF.</li>
+            <li>
+              Wrote two free TryHackMe rooms, Cat Pictures 1 and 2, each joined by nearly 14,000
+              users. Top 1% of TryHackMe users.
+            </li>
+            <li>
+              Write forensics challenges for YUNCTF, the McGill Cybersecurity Club's CTF, and ranked
+              1st on its leaderboard (Dec 2026).
+            </li>
             <li>
               Administer Linux and Unix systems with a focus on virtualized applications and
               simulated high-availability Kubernetes environments.
@@ -164,11 +172,14 @@ import Base from '../layouts/Base.astro';
             </tr>
             <tr>
               <th scope="row">Embedded</th>
-              <td>TMS570, JTAG debugging, oscilloscopes, MATLAB/Simulink</td>
+              <td>TMS570, FreeRTOS, SPI, Reliance Edge, JTAG debugging, oscilloscopes, MATLAB/Simulink</td>
             </tr>
             <tr>
               <th scope="row">Security</th>
-              <td>Penetration testing, CTF, vulnerability research, least-privilege design</td>
+              <td>
+                Penetration testing, Active Directory, memory forensics, Volatility 3, Nmap,
+                Metasploit, BloodHound
+              </td>
             </tr>
           </tbody>
         </table>
@@ -178,12 +189,23 @@ import Base from '../layouts/Base.astro';
         <h2>Selected Projects</h2>
         <ul>
           <li>
-            <strong>Orbital CubeSat C&amp;DH</strong> — Firmware and software stack for the
-            TMS570 onboard computer.
+            <strong>Orbital CubeSat C&amp;DH</strong> — FreeRTOS flight software and drivers for
+            the TMS570 onboard computer.
           </li>
           <li>
             <strong>nix-lab</strong> — Single-flake NixOS homelab; every host reproducible, every
             change reversible.
+          </li>
+          <li>
+            <strong>hackwatch</strong> — Self-hosted release watcher and patcher in Python and
+            FastAPI, with approval, save backups, and rollback; 150+ tests.
+          </li>
+          <li>
+            <strong>ocw-mcp</strong> — MCP server that finds MIT OpenCourseWare problem sets, exams,
+            and solutions by topic.
+          </li>
+          <li>
+            <strong>CobraC</strong> — C compiler in Python targeting x86-64 (in progress).
           </li>
           <li>
             <strong>grimoire</strong> — Blood on the Clocktower bot for Discord, replacing
@@ -193,9 +215,6 @@ import Base from '../layouts/Base.astro';
             <strong>CVE-2012-2982</strong> — End-to-end reproduction and exploit of a Webmin
             authenticated RCE.
           </li>
-          <li>
-            <strong>evil-tetris</strong> — A deliberately hostile Tetris clone in Godot.
-          </li>
         </ul>
         <p style="margin-top: 0.8rem;">
           <a href="/systems">Full system records →</a>
@@ -203,11 +222,13 @@ import Base from '../layouts/Base.astro';
       </div>
 
       <div class="doc-block">
-        <h2>Awards</h2>
+        <h2>Awards &amp; Certificates</h2>
         <ul>
-          <li>1st Place, CTF Introduction Course — DEF CON 31 (2023).</li>
+          <li>1st of 10 teams, CTF Introduction Course — DEF CON 31 (2023, team leader).</li>
           <li>Enigma Award — US Space and Rocket Center Cyber Camp (Jun 2023).</li>
           <li>Capstone Awards — TryHackMe (2021–2023).</li>
+          <li>Jr Penetration Tester Certificate — TryHackMe (Dec 2024).</li>
+          <li>Throwback Completion Certificate — TryHackMe (Apr 2021).</li>
         </ul>
       </div>
 

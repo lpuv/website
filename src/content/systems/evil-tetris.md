@@ -7,8 +7,9 @@ period: "2025"
 status: archived
 stack: [GDScript, Godot]
 repo: https://github.com/lpuv/evil-tetris
+live: https://lunapuv.itch.io/evil-tetris
 order: 50
-featured: true
+featured: false
 ---
 
 ## What it is

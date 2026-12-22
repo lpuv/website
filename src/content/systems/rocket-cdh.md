@@ -2,11 +2,11 @@
 title: "Orbital CubeSat C&DH"
 designation: Embedded
 summary: Firmware for the command and data handling system on McGill's Orbital CubeSat. FreeRTOS on a TMS570.
-role: C&DH Lead
+role: C&DH member
 period: "Sep 2025 — present"
 status: ongoing
-stack: [C, FreeRTOS, TMS570, CMake]
-order: 15
+stack: [C, FreeRTOS, TMS570, SPI, Reliance Edge, CMake]
+order: 11
 featured: true
 ---
 
@@ -14,13 +14,15 @@ featured: true
 
 The C&DH division builds the command and data handling system for McGill's Orbital CubeSat (OCS). The flight MCU is a TMS570LS0714PZQ. We develop on a TMS570LS1224 dev board, which is close enough to bring up drivers and far enough that the board config has to be swappable.
 
-I lead the division: architecture, the test plan, and the coordination between subsystems that all want to send data through the same computer.
+I'm one of five people in the division. I write flight software and drivers in C, work on how data gets in from the other subsystems, and look after our DevOps workflows.
 
 ## What's in the repo
 
 FreeRTOS runs the scheduler. The repo has the HAL and board configs, a NOR flash driver, a diagnostic service, and tests that run on the board. The `dev` branch carries the TMS570LS1224 configs; the flight MCU config is meant to be a swap, not a rewrite.
 
-The repository is private (McGill Rocket Team).
+My part includes drivers that sit on top of the manufacturer's and read and write SPI memory, and setting up Reliance Edge, the file system that goes on it.
+
+The flight repository is private (McGill Rocket Team). The [FreeRTOS and CMake base project](https://github.com/lpuv/TMS570LS0714-freertos-cmake) I made for the chip is public.
 
 ## What's hard
 

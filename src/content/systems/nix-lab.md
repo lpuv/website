@@ -7,7 +7,7 @@ period: 2024 — present
 status: operational
 stack: [NixOS, Nix flakes, Proxmox, LXC]
 repo: https://github.com/lpuv/nix-lab
-order: 10
+order: 13
 featured: true
 ---
 

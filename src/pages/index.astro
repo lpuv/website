@@ -9,8 +9,8 @@ const work = featured.length ? featured : systems.slice(0, 6);
 
 const skills = [
   { name: 'Infrastructure', value: 'Linux, NixOS, Proxmox, Kubernetes, Ansible, OpenShift, Docker' },
-  { name: 'Security', value: 'Pentesting, CTFs, vulnerability research, least-privilege design' },
-  { name: 'Embedded', value: 'TMS570, FreeRTOS, JTAG, oscilloscopes, MATLAB/Simulink' },
+  { name: 'Security', value: 'Pentesting, Active Directory, memory forensics, CTFs, writing challenges' },
+  { name: 'Embedded', value: 'TMS570, FreeRTOS, SPI, JTAG, oscilloscopes, MATLAB/Simulink' },
   { name: 'Languages', value: 'C, C++, Python, JavaScript, Java, Swift' },
 ];
 
@@ -30,7 +30,8 @@ const fmt = (d: Date) =>
       <h1 class="room__title" id="room-title">Luna Puvilland</h1>
       <p class="room__lede">
         I build systems that have to keep running: satellite firmware, a homelab rebuilt from
-        flakes, and packages in Fedora. And I take old and new software alike apart to see how it breaks.
+        flakes, and packages in Fedora. I also take software apart to see how it breaks, and write
+        CTF challenges so other people can too.
       </p>
     </div>
 
@@ -105,10 +106,10 @@ const fmt = (d: Date) =>
           <div>
             <p class="power__label">Stats</p>
             <dl class="power__stats">
-              <div><dt>Now</dt><dd>C&amp;DH lead, McGill Orbital CubeSat</dd></div>
+              <div><dt>Now</dt><dd>Flight software, McGill Orbital CubeSat</dd></div>
               <div><dt>Since 2021</dt><dd>Packager &amp; infra volunteer, Fedora</dd></div>
               <div><dt>Based</dt><dd>Montréal (from Los Angeles)</dd></div>
-              <div><dt>Seeking</dt><dd>Internships: infrastructure, security, embedded</dd></div>
+              <div><dt>Seeking</dt><dd>Summer 2027 internships: security, software, embedded</dd></div>
             </dl>
           </div>
           <div>
@@ -199,7 +200,7 @@ const fmt = (d: Date) =>
       </button>
       <h2 class="section__title" id="save-title">Say hello</h2>
       <p class="save__line" data-save-line>
-        Open to internships in infrastructure, security, and embedded. Email is the reliable one.
+        Looking for a Summer 2027 internship in security, software, or embedded. Email is the reliable one.
       </p>
       <div class="save__file box">
         <div class="save__row">
